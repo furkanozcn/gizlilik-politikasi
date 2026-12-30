@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Yuvamız</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --rose:#CC5F80; --ink:#241C1F; --muted:#8C8084; --bg:#FBF7F4; --card:#fff; --line:#eadde2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --rose:#F08AA8; --ink:#F6F0F2; --muted:#A39A9D; --bg:#121011; --card:#1E1B1C; --line:#3a3033; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
+  header { background: linear-gradient(145deg,#D86A8B,#B565A0 50%,#8C6BC8); color:#fff; padding:40px 20px; }
+  header .wrap { display:flex; align-items:center; gap:16px; }
+  header img { width:64px; height:64px; border-radius:15px; }
+  header a { color:#fff; text-decoration:none; font-weight:700; font-size:22px; }
+  nav { margin-top:8px; font-size:15px; } nav a { font-weight:500 !important; font-size:15px !important; opacity:.9; margin-right:16px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  main { padding:24px 20px 64px; }
+  h1 { font-size:28px; line-height:1.25; margin:28px 0 8px; }
+  h2 { font-size:20px; margin:28px 0 8px; }
+  a { color:var(--rose); }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:12px; overflow:hidden; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  em { color:var(--muted); }
+</style></head>
+<body>
+<header><div class="wrap"><img src="icon.png" alt=""><div>
+  <a href="index.html">Yuvamız</a>
+  <nav><a href="index.html">Destek · Support</a><a href="privacy.html">Gizlilik · Privacy</a></nav>
+</div></div></header>
+<main class="wrap"><h1>Yuvamız — Gizlilik Politikası</h1>
+<p><em>Son güncelleme: 23 Aralık 2026</em></p>
+<p>Bu politika, Yuvamız mobil uygulamasının (&quot;Uygulama&quot;) hangi verileri neden işlediğini açıklar.
+Uygulama ücretsizdir; giderlerini <strong>reklamlar</strong> ve <strong>satış ortaklığı bağlantıları</strong> karşılar.</p>
+<h2>Özet</h2>
+<ul>
+<li>Listen (ürünler, markalar, fiyatlar, notlar, bütçe) reklam ya da analiz için <strong>asla kullanılmaz ve paylaşılmaz</strong>.</li>
+<li>Uygulamada Google AdMob reklamları gösterilir. Kişiselleştirilmiş reklam yalnızca iznin varsa gösterilir.</li>
+<li>Hangi özelliklerin kullanıldığını ve uygulama hatalarını anonim olarak ölçeriz; Ayarlar → Gizlilik&#39;ten kapatabilirsin.</li>
+<li>Listeni eşinle paylaşırsan liste, eşitlenebilmesi için Google Firebase sunucularında saklanır.</li>
+</ul>
+<h2>1. Telefonunda saklanan veriler</h2>
+<p>Liste (kategoriler, ürünler, marka, fiyat, adet, notlar, alındı bilgisi), bütçen ve tercihlerin cihazında saklanır.
+Uygulamayı silmek bu verileri de siler.</p>
+<h2>2. Bulut yedeği ve ortak liste</h2>
+<p>Uygulama ilk açılışta listeni bir kez otomatik olarak buluta yedekler; böylece telefonun değişse ya da
+uygulamayı silsen de listen kaybolmaz (geri yüklemek için Ayarlar&#39;daki kodu &quot;Davet koduyla katıl&quot;a girmen
+yeterlidir). Yedeği istemiyorsan Ayarlar → Ortak liste → &quot;Ortak listeden ayrıl&quot; ile kapatabilirsin; bir daha
+otomatik açılmaz. Aynı altyapı &quot;Eşinle paylaş&quot; ya da &quot;Davet koduyla katıl&quot; kullandığında da çalışır:</p>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Neden</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rastgele, anonim bir kullanıcı kimliği (Firebase Anonymous Authentication)</td>
+<td>Listeye kimin erişebileceğini belirlemek. Ad, e-posta ya da telefon numarası istenmez.</td>
+</tr>
+<tr>
+<td>Liste içeriği ve bütçe</td>
+<td>Listeyi iki telefonda aynı tutmak.</td>
+</tr>
+<tr>
+<td>Davet kodu ve üyelerin anonim kimlikleri</td>
+<td>Eşinin listeye katılabilmesi.</td>
+</tr>
+</tbody></table>
+<p>Bu veriler Google&#39;ın Cloud Firestore ve Firebase Authentication hizmetlerinde şifreli olarak tutulur; listeye
+yalnızca üyeleri erişebilir.</p>
+<h2>3. Reklamlar (Google AdMob)</h2>
+<p>Uygulamada Google AdMob tarafından sunulan reklamlar gösterilir. Reklam göstermek, sahtekârlığı önlemek ve
+reklamları ölçmek için Google şu verileri toplayabilir: reklam kimliği (Android reklam kimliği, iOS&#39;ta yalnızca
+izin verirsen IDFA), IP adresi ve buna dayalı yaklaşık konum, cihaz ve işletim sistemi bilgisi, reklam
+etkileşimleri.</p>
+<ul>
+<li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre&#39;de</strong> uygulama ilk açılışta Google&#39;ın izin formunu gösterir;
+tercihini Ayarlar → Gizlilik → <strong>Reklam ve izin tercihleri</strong>&#39;nden istediğin zaman değiştirebilirsin.</li>
+<li><strong>iPhone&#39;da</strong> kişiselleştirilmiş reklam için Apple&#39;ın &quot;İzleme izni&quot; sorulur. İzin vermezsen reklamlar yine
+gösterilir ama kişiselleştirilmez. Bu izni iOS Ayarlar → Gizlilik ve Güvenlik → İzleme&#39;den değiştirebilirsin.</li>
+<li><strong>Android&#39;de</strong> reklam kimliğini cihaz Ayarlar → Gizlilik → Reklamlar&#39;dan sıfırlayabilir ya da silebilirsin.</li>
+</ul>
+<p>Google&#39;ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<h2>4. Kullanım istatistikleri ve hata raporları (Firebase Analytics, Crashlytics)</h2>
+<p>Uygulamayı geliştirmek için şunları ölçeriz: hangi ekranların açıldığı, ürün ekleme/işaretleme, liste paylaşma,
+mağaza bağlantısına dokunma gibi olayların sayısı (ürün adı, marka ya da fiyat <strong>olmadan</strong>), uygulama
+sürümü, cihaz modeli, işletim sistemi, ülke ve uygulama çöktüğünde hata kaydı.</p>
+<p>Bu veriler reklam kişiselleştirmesi için kullanılmaz. <strong>Ayarlar → Gizlilik → Kullanım istatistikleri</strong>
+anahtarını kapatarak toplamayı durdurabilirsin.</p>
+<h2>5. Mağaza bağlantıları (satış ortaklığı)</h2>
+<p>Ürün detayındaki &quot;İnternette bak&quot; düğmeleri ürünü seçtiğin mağazada (ör. Trendyol, Hepsiburada, Amazon) arar.
+Bu bağlantılar satış ortaklığı bağlantısı olabilir: alışveriş yaparsan, sana ek bir maliyet olmadan uygulamaya
+komisyon ödenebilir. Bağlantıya dokunduğunda mağaza ya da satış ortaklığı ağı kendi gizlilik politikasına göre
+çerez ve benzeri teknolojiler kullanabilir. Uygulama bu mağazalara listeni göndermez; yalnızca aradığın ürünün adı
+(ve varsa markası) arama adresinde yer alır.</p>
+<h2>6. Verilerin paylaşıldığı taraflar</h2>
+<table>
+<thead>
+<tr>
+<th>Taraf</th>
+<th>Ne için</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Google LLC (Firebase)</td>
+<td>Ortak liste, kullanım istatistikleri, hata raporları (hizmet sağlayıcı olarak)</td>
+</tr>
+<tr>
+<td>Google LLC (AdMob) ve reklam ortakları</td>
+<td>Reklam gösterimi ve ölçümü</td>
+</tr>
+<tr>
+<td>Seçtiğin mağaza / satış ortaklığı ağı</td>
+<td>Yalnızca bağlantıya dokunursan, aranan ürün adı</td>
+</tr>
+</tbody></table>
+<p>Verilerini satmıyoruz.</p>
+<h2>7. Haklarını kullanma ve silme</h2>
+<p>6698 sayılı KVKK ve GDPR kapsamında verilerine erişme, düzeltme, silme ve itiraz etme hakların vardır.</p>
+<ul>
+<li><strong>Ortak listeden ayrılmak:</strong> Ayarlar → Ortak liste → &quot;Ortak listeden ayrıl&quot;.</li>
+<li><strong>Sunucudaki listenin silinmesi:</strong> aşağıdaki adrese davet kodunla yaz; liste 30 gün içinde silinir.</li>
+<li><strong>İstatistikler:</strong> Ayarlar → Gizlilik → Kullanım istatistikleri&#39;ni kapat.</li>
+<li><strong>Reklamlar:</strong> yukarıdaki 3. bölümdeki ayarlar.</li>
+</ul>
+<h2>8. Çocuklar</h2>
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamaz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada yayımlanır ve yukarıdaki tarih güncellenir.</p>
+<h2>İletişim</h2>
+<p>Sorular ve talepler için: <a href="mailto:mftech.help@gmail.com">mftech.help@gmail.com</a></p>
+<hr>
+<h1>Yuvamız — Privacy Policy</h1>
+<p><em>Last updated: 23 December 2026</em></p>
+<p>The app is free; it is funded by <strong>ads</strong> and <strong>affiliate links</strong>.</p>
+<h2>Summary</h2>
+<ul>
+<li>Your list (items, brands, prices, notes, budget) is <strong>never used or shared</strong> for ads or analytics.</li>
+<li>The app shows Google AdMob ads. Personalised ads are shown only with your consent.</li>
+<li>We measure feature usage and app errors anonymously; you can turn this off in Settings → Privacy.</li>
+<li>If you share your list with your partner, it is stored on Google Firebase so it can sync.</li>
+</ul>
+<h2>1. Data on your phone</h2>
+<p>Your list, budget and preferences are stored on your device and deleted when you uninstall the app.</p>
+<h2>2. Cloud backup and shared list</h2>
+<p>On first launch the app backs up your list to the cloud once, so it survives a new phone or a reinstall
+(restore it by entering the code shown in Settings under &quot;Join with a code&quot;). Turn the backup off in Settings →
+Shared list → &quot;Leave shared list&quot;; it is not turned on again automatically. The same service is used when you
+share the list with your partner or join theirs:</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A random, anonymous user ID (Firebase Anonymous Authentication)</td>
+<td>Access control. No name, email or phone number is requested.</td>
+</tr>
+<tr>
+<td>List contents and budget</td>
+<td>Keeping the list in sync on both phones.</td>
+</tr>
+<tr>
+<td>Invite code and members&#39; anonymous IDs</td>
+<td>Letting your partner join.</td>
+</tr>
+</tbody></table>
+<p>Stored encrypted in Google Cloud Firestore and Firebase Authentication; only members can access a list.</p>
+<h2>3. Ads (Google AdMob)</h2>
+<p>Google may collect the advertising ID (Android advertising ID; on iOS the IDFA only if you allow tracking), IP
+address and approximate location derived from it, device and OS information, and ad interactions, to serve and
+measure ads and prevent fraud.</p>
+<ul>
+<li><strong>In the EEA, UK and Switzerland</strong> the app shows Google&#39;s consent form on first launch; change your choice any
+time in Settings → Privacy → <strong>Ad and consent preferences</strong>.</li>
+<li><strong>On iPhone</strong> Apple&#39;s tracking permission is requested for personalised ads. If you decline, ads are still shown
+but are not personalised.</li>
+<li><strong>On Android</strong> you can reset or delete your advertising ID in device Settings → Privacy → Ads.</li>
+</ul>
+<p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<h2>4. Usage statistics and crash reports (Firebase Analytics, Crashlytics)</h2>
+<p>We count events such as screens opened, items added or ticked, lists shared and store links tapped (<strong>without</strong>
+item names, brands or prices), plus app version, device model, OS, country and crash logs. This data is not used for
+ad personalisation. Turn it off in <strong>Settings → Privacy → Usage statistics</strong>.</p>
+<h2>5. Store links (affiliate)</h2>
+<p>&quot;Find online&quot; buttons search for the item in the store you choose. These may be affiliate links: if you buy
+something, the app may earn a commission at no extra cost to you. The store or affiliate network may use cookies
+under its own privacy policy. Only the searched item name (and brand, if set) is included in the link.</p>
+<h2>6. Who receives data</h2>
+<p>Google LLC (Firebase: shared list, statistics, crash reports, as a service provider), Google LLC (AdMob) and its ad
+partners (ads), and the store/affiliate network you choose (only the searched item name, only when you tap a link).
+We do not sell your data.</p>
+<h2>7. Your rights and deletion</h2>
+<p>Under GDPR and Turkish KVKK (Law No. 6698) you may access, correct, delete or object to processing of your data.
+Leave a shared list in Settings; to delete a shared list from the server, email us with its invite code (deleted
+within 30 days). Turn off statistics in Settings → Privacy; ad controls are described in section 3.</p>
+<h2>8. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+<h2>Contact</h2>
+<p><a href="mailto:mftech.help@gmail.com">mftech.help@gmail.com</a></p>
+</main>
+</body></html>
